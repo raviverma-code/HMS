@@ -1,0 +1,510 @@
+2025-09-13T15:54:36.425+05:30  INFO 3332 --- [BookingServices] [restartedMain] com.Booking.BookingServicesApplication   : Starting BookingServicesApplication using Java 17.0.12 with PID 3332 (C:\Spring boot (STS)\Microservice_Project\BookingServices\target\classes started by admin in C:\Spring boot (STS)\Microservice_Project\BookingServices)
+2025-09-13T15:54:36.429+05:30  INFO 3332 --- [BookingServices] [restartedMain] com.Booking.BookingServicesApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-09-13T15:54:36.540+05:30  INFO 3332 --- [BookingServices] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-13T15:54:36.541+05:30  INFO 3332 --- [BookingServices] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-13T15:54:37.820+05:30  INFO 3332 --- [BookingServices] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-13T15:54:37.859+05:30  INFO 3332 --- [BookingServices] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 19 ms. Found 0 JPA repository interfaces.
+2025-09-13T15:54:38.233+05:30  INFO 3332 --- [BookingServices] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=0c505254-b5a4-34a6-a560-f03da80e8d4d
+2025-09-13T15:54:39.065+05:30  INFO 3332 --- [BookingServices] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 3600 (http)
+2025-09-13T15:54:39.085+05:30  INFO 3332 --- [BookingServices] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-13T15:54:39.086+05:30  INFO 3332 --- [BookingServices] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-13T15:54:39.175+05:30  INFO 3332 --- [BookingServices] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-13T15:54:39.176+05:30  INFO 3332 --- [BookingServices] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2634 ms
+2025-09-13T15:54:39.320+05:30  WARN 3332 --- [BookingServices] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: Failed to initialize dependency 'dataSourceScriptDatabaseInitializer' of LoadTimeWeaverAware bean 'entityManagerFactory': Error creating bean with name 'dataSourceScriptDatabaseInitializer' defined in class path resource [org/springframework/boot/autoconfigure/sql/init/DataSourceInitializationConfiguration.class]: Unsatisfied dependency expressed through method 'dataSourceScriptDatabaseInitializer' parameter 0: Error creating bean with name 'dataSource' defined in class path resource [org/springframework/boot/autoconfigure/jdbc/DataSourceConfiguration$Hikari.class]: Failed to instantiate [com.zaxxer.hikari.HikariDataSource]: Factory method 'dataSource' threw exception with message: Failed to determine a suitable driver class
+2025-09-13T15:54:39.326+05:30  INFO 3332 --- [BookingServices] [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-09-13T15:54:39.361+05:30  INFO 3332 --- [BookingServices] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-09-13T15:54:39.406+05:30 ERROR 3332 --- [BookingServices] [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Failed to configure a DataSource: 'url' attribute is not specified and no embedded datasource could be configured.
+
+Reason: Failed to determine a suitable driver class
+
+
+Action:
+
+Consider the following:
+	If you want an embedded database (H2, HSQL or Derby), please put it on the classpath.
+	If you have database settings to be loaded from a particular profile you may need to activate it (no profiles are currently active).
+
+2025-09-13T15:58:02.944+05:30  INFO 7040 --- [BookingServices] [restartedMain] com.Booking.BookingServicesApplication   : Starting BookingServicesApplication using Java 17.0.12 with PID 7040 (C:\Spring boot (STS)\Microservice_Project\BookingServices\target\classes started by admin in C:\Spring boot (STS)\Microservice_Project\BookingServices)
+2025-09-13T15:58:02.964+05:30  INFO 7040 --- [BookingServices] [restartedMain] com.Booking.BookingServicesApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-09-13T15:58:03.060+05:30  INFO 7040 --- [BookingServices] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-13T15:58:03.061+05:30  INFO 7040 --- [BookingServices] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-13T15:58:04.406+05:30  INFO 7040 --- [BookingServices] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-13T15:58:04.449+05:30  INFO 7040 --- [BookingServices] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 23 ms. Found 0 JPA repository interfaces.
+2025-09-13T15:58:04.850+05:30  INFO 7040 --- [BookingServices] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=0c505254-b5a4-34a6-a560-f03da80e8d4d
+2025-09-13T15:58:05.770+05:30  INFO 7040 --- [BookingServices] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 3600 (http)
+2025-09-13T15:58:05.789+05:30  INFO 7040 --- [BookingServices] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-13T15:58:05.790+05:30  INFO 7040 --- [BookingServices] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-13T15:58:05.888+05:30  INFO 7040 --- [BookingServices] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-13T15:58:05.889+05:30  INFO 7040 --- [BookingServices] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2827 ms
+2025-09-13T15:58:06.049+05:30  WARN 7040 --- [BookingServices] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: Failed to initialize dependency 'dataSourceScriptDatabaseInitializer' of LoadTimeWeaverAware bean 'entityManagerFactory': Error creating bean with name 'dataSourceScriptDatabaseInitializer' defined in class path resource [org/springframework/boot/autoconfigure/sql/init/DataSourceInitializationConfiguration.class]: Unsatisfied dependency expressed through method 'dataSourceScriptDatabaseInitializer' parameter 0: Error creating bean with name 'dataSource' defined in class path resource [org/springframework/boot/autoconfigure/jdbc/DataSourceConfiguration$Hikari.class]: Failed to instantiate [com.zaxxer.hikari.HikariDataSource]: Factory method 'dataSource' threw exception with message: Failed to determine a suitable driver class
+2025-09-13T15:58:06.056+05:30  INFO 7040 --- [BookingServices] [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-09-13T15:58:06.105+05:30  INFO 7040 --- [BookingServices] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-09-13T15:58:06.155+05:30 ERROR 7040 --- [BookingServices] [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Failed to configure a DataSource: 'url' attribute is not specified and no embedded datasource could be configured.
+
+Reason: Failed to determine a suitable driver class
+
+
+Action:
+
+Consider the following:
+	If you want an embedded database (H2, HSQL or Derby), please put it on the classpath.
+	If you have database settings to be loaded from a particular profile you may need to activate it (no profiles are currently active).
+
+2025-09-13T16:02:03.242+05:30  INFO 9716 --- [BookingServices] [restartedMain] com.Booking.BookingServicesApplication   : Starting BookingServicesApplication using Java 17.0.12 with PID 9716 (C:\Spring boot (STS)\Microservice_Project\BookingServices\target\classes started by admin in C:\Spring boot (STS)\Microservice_Project\BookingServices)
+2025-09-13T16:02:03.246+05:30  INFO 9716 --- [BookingServices] [restartedMain] com.Booking.BookingServicesApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-09-13T16:02:03.357+05:30  INFO 9716 --- [BookingServices] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-13T16:02:03.358+05:30  INFO 9716 --- [BookingServices] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-13T16:02:04.924+05:30  INFO 9716 --- [BookingServices] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=a0c3ab14-cbed-3efc-ad18-3e9c25a32935
+2025-09-13T16:02:05.575+05:30  INFO 9716 --- [BookingServices] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 3600 (http)
+2025-09-13T16:02:05.597+05:30  INFO 9716 --- [BookingServices] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-13T16:02:05.597+05:30  INFO 9716 --- [BookingServices] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-13T16:02:05.694+05:30  INFO 9716 --- [BookingServices] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-13T16:02:05.695+05:30  INFO 9716 --- [BookingServices] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2336 ms
+2025-09-13T16:02:05.813+05:30  WARN 9716 --- [BookingServices] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'bookingController': Unsatisfied dependency expressed through field 'propertyClient': No qualifying bean of type 'com.Booking.client.PropertyClient' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {@org.springframework.beans.factory.annotation.Autowired(required=true)}
+2025-09-13T16:02:05.819+05:30  INFO 9716 --- [BookingServices] [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-09-13T16:02:05.850+05:30  INFO 9716 --- [BookingServices] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-09-13T16:02:05.895+05:30 ERROR 9716 --- [BookingServices] [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Field propertyClient in com.Booking.controller.BookingController required a bean of type 'com.Booking.client.PropertyClient' that could not be found.
+
+The injection point has the following annotations:
+	- @org.springframework.beans.factory.annotation.Autowired(required=true)
+
+
+Action:
+
+Consider defining a bean of type 'com.Booking.client.PropertyClient' in your configuration.
+
+2025-09-13T16:05:46.513+05:30  INFO 9944 --- [BookingServices] [restartedMain] com.Booking.BookingServicesApplication   : Starting BookingServicesApplication using Java 17.0.12 with PID 9944 (C:\Spring boot (STS)\Microservice_Project\BookingServices\target\classes started by admin in C:\Spring boot (STS)\Microservice_Project\BookingServices)
+2025-09-13T16:05:46.517+05:30  INFO 9944 --- [BookingServices] [restartedMain] com.Booking.BookingServicesApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-09-13T16:05:46.643+05:30  INFO 9944 --- [BookingServices] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-13T16:05:46.644+05:30  INFO 9944 --- [BookingServices] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-13T16:05:48.250+05:30  INFO 9944 --- [BookingServices] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=1b360455-dc69-3a24-bac1-a3b507f8c710
+2025-09-13T16:05:49.078+05:30  INFO 9944 --- [BookingServices] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 3600 (http)
+2025-09-13T16:05:49.107+05:30  INFO 9944 --- [BookingServices] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-13T16:05:49.108+05:30  INFO 9944 --- [BookingServices] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-13T16:05:49.230+05:30  INFO 9944 --- [BookingServices] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-13T16:05:49.231+05:30  INFO 9944 --- [BookingServices] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2585 ms
+2025-09-13T16:05:49.622+05:30  WARN 9944 --- [BookingServices] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-09-13T16:05:49.637+05:30  WARN 9944 --- [BookingServices] [restartedMain] s.c.a.AnnotationConfigApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'eurekaAutoServiceRegistration' defined in class path resource [org/springframework/cloud/netflix/eureka/EurekaClientAutoConfiguration.class]: Unsatisfied dependency expressed through method 'eurekaAutoServiceRegistration' parameter 1: Error creating bean with name 'eurekaServiceRegistry' defined in class path resource [org/springframework/cloud/netflix/eureka/EurekaClientAutoConfiguration.class]: Unsatisfied dependency expressed through method 'eurekaServiceRegistry' parameter 0: Error creating bean with name 'eurekaInstanceConfigBean' defined in class path resource [org/springframework/cloud/netflix/eureka/EurekaClientAutoConfiguration.class]: Failed to instantiate [org.springframework.cloud.netflix.eureka.EurekaInstanceConfigBean]: Factory method 'eurekaInstanceConfigBean' threw exception with message: For input string: "3600 "
+2025-09-13T16:05:49.639+05:30  WARN 9944 --- [BookingServices] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'bookingController': Unsatisfied dependency expressed through field 'propertyClient': Error creating bean with name 'com.Booking.client.PropertyClient': FactoryBean threw exception on object creation
+2025-09-13T16:05:49.641+05:30  INFO 9944 --- [BookingServices] [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-09-13T16:05:49.678+05:30  INFO 9944 --- [BookingServices] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-09-13T16:05:49.720+05:30 ERROR 9944 --- [BookingServices] [restartedMain] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'bookingController': Unsatisfied dependency expressed through field 'propertyClient': Error creating bean with name 'com.Booking.client.PropertyClient': FactoryBean threw exception on object creation
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.resolveFieldValue(AutowiredAnnotationBeanPostProcessor.java:788) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.inject(AutowiredAnnotationBeanPostProcessor.java:768) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.annotation.InjectionMetadata.inject(InjectionMetadata.java:146) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:509) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1459) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:606) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1222) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1188) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1123) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:987) ~[spring-context-6.2.10.jar:6.2.10]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627) ~[spring-context-6.2.10.jar:6.2.10]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.5.5.jar:3.5.5]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752) ~[spring-boot-3.5.5.jar:3.5.5]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439) ~[spring-boot-3.5.5.jar:3.5.5]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318) ~[spring-boot-3.5.5.jar:3.5.5]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) ~[spring-boot-3.5.5.jar:3.5.5]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) ~[spring-boot-3.5.5.jar:3.5.5]
+	at com.Booking.BookingServicesApplication.main(BookingServicesApplication.java:15) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50) ~[spring-boot-devtools-3.5.5.jar:3.5.5]
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'com.Booking.client.PropertyClient': FactoryBean threw exception on object creation
+	at org.springframework.beans.factory.support.FactoryBeanRegistrySupport.doGetObjectFromFactoryBean(FactoryBeanRegistrySupport.java:206) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.FactoryBeanRegistrySupport.getObjectFromFactoryBean(FactoryBeanRegistrySupport.java:133) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getObjectForBeanInstance(AbstractBeanFactory.java:1896) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getObjectForBeanInstance(AbstractAutowireCapableBeanFactory.java:1316) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:349) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1752) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1635) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.resolveFieldValue(AutowiredAnnotationBeanPostProcessor.java:785) ~[spring-beans-6.2.10.jar:6.2.10]
+	... 27 common frames omitted
+Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'eurekaAutoServiceRegistration' defined in class path resource [org/springframework/cloud/netflix/eureka/EurekaClientAutoConfiguration.class]: Unsatisfied dependency expressed through method 'eurekaAutoServiceRegistration' parameter 1: Error creating bean with name 'eurekaServiceRegistry' defined in class path resource [org/springframework/cloud/netflix/eureka/EurekaClientAutoConfiguration.class]: Unsatisfied dependency expressed through method 'eurekaServiceRegistry' parameter 0: Error creating bean with name 'eurekaInstanceConfigBean' defined in class path resource [org/springframework/cloud/netflix/eureka/EurekaClientAutoConfiguration.class]: Failed to instantiate [org.springframework.cloud.netflix.eureka.EurekaInstanceConfigBean]: Factory method 'eurekaInstanceConfigBean' threw exception with message: For input string: "3600 "
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:804) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:546) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1375) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1205) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:207) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.context.event.AbstractApplicationEventMulticaster.retrieveApplicationListeners(AbstractApplicationEventMulticaster.java:267) ~[spring-context-6.2.10.jar:6.2.10]
+	at org.springframework.context.event.AbstractApplicationEventMulticaster.getApplicationListeners(AbstractApplicationEventMulticaster.java:223) ~[spring-context-6.2.10.jar:6.2.10]
+	at org.springframework.context.event.SimpleApplicationEventMulticaster.multicastEvent(SimpleApplicationEventMulticaster.java:145) ~[spring-context-6.2.10.jar:6.2.10]
+	at org.springframework.context.support.AbstractApplicationContext.publishEvent(AbstractApplicationContext.java:454) ~[spring-context-6.2.10.jar:6.2.10]
+	at org.springframework.context.support.AbstractApplicationContext.publishEvent(AbstractApplicationContext.java:460) ~[spring-context-6.2.10.jar:6.2.10]
+	at org.springframework.context.support.AbstractApplicationContext.publishEvent(AbstractApplicationContext.java:387) ~[spring-context-6.2.10.jar:6.2.10]
+	at org.springframework.context.support.AbstractApplicationContext.finishRefresh(AbstractApplicationContext.java:1009) ~[spring-context-6.2.10.jar:6.2.10]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:630) ~[spring-context-6.2.10.jar:6.2.10]
+	at org.springframework.cloud.context.named.NamedContextFactory.createContext(NamedContextFactory.java:139) ~[spring-cloud-context-4.3.0.jar:4.3.0]
+	at org.springframework.cloud.context.named.NamedContextFactory.getContext(NamedContextFactory.java:123) ~[spring-cloud-context-4.3.0.jar:4.3.0]
+	at org.springframework.cloud.context.named.NamedContextFactory.getInstance(NamedContextFactory.java:200) ~[spring-cloud-context-4.3.0.jar:4.3.0]
+	at org.springframework.cloud.openfeign.FeignClientFactoryBean.get(FeignClientFactoryBean.java:398) ~[spring-cloud-openfeign-core-4.3.0.jar:4.3.0]
+	at org.springframework.cloud.openfeign.FeignClientFactoryBean.feign(FeignClientFactoryBean.java:136) ~[spring-cloud-openfeign-core-4.3.0.jar:4.3.0]
+	at org.springframework.cloud.openfeign.FeignClientFactoryBean.getTarget(FeignClientFactoryBean.java:468) ~[spring-cloud-openfeign-core-4.3.0.jar:4.3.0]
+	at org.springframework.cloud.openfeign.FeignClientFactoryBean.getObject(FeignClientFactoryBean.java:456) ~[spring-cloud-openfeign-core-4.3.0.jar:4.3.0]
+	at org.springframework.beans.factory.support.FactoryBeanRegistrySupport.doGetObjectFromFactoryBean(FactoryBeanRegistrySupport.java:200) ~[spring-beans-6.2.10.jar:6.2.10]
+	... 36 common frames omitted
+Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'eurekaServiceRegistry' defined in class path resource [org/springframework/cloud/netflix/eureka/EurekaClientAutoConfiguration.class]: Unsatisfied dependency expressed through method 'eurekaServiceRegistry' parameter 0: Error creating bean with name 'eurekaInstanceConfigBean' defined in class path resource [org/springframework/cloud/netflix/eureka/EurekaClientAutoConfiguration.class]: Failed to instantiate [org.springframework.cloud.netflix.eureka.EurekaInstanceConfigBean]: Factory method 'eurekaInstanceConfigBean' threw exception with message: For input string: "3600 "
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:804) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:546) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1375) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1205) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1752) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1635) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:913) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:791) ~[spring-beans-6.2.10.jar:6.2.10]
+	... 61 common frames omitted
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'eurekaInstanceConfigBean' defined in class path resource [org/springframework/cloud/netflix/eureka/EurekaClientAutoConfiguration.class]: Failed to instantiate [org.springframework.cloud.netflix.eureka.EurekaInstanceConfigBean]: Factory method 'eurekaInstanceConfigBean' threw exception with message: For input string: "3600 "
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:657) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:645) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1375) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1205) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1690) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1635) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:913) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:791) ~[spring-beans-6.2.10.jar:6.2.10]
+	... 75 common frames omitted
+Caused by: org.springframework.beans.BeanInstantiationException: Failed to instantiate [org.springframework.cloud.netflix.eureka.EurekaInstanceConfigBean]: Factory method 'eurekaInstanceConfigBean' threw exception with message: For input string: "3600 "
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.lambda$instantiate$0(SimpleInstantiationStrategy.java:200) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiateWithFactoryMethod(SimpleInstantiationStrategy.java:89) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:169) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:653) ~[spring-beans-6.2.10.jar:6.2.10]
+	... 88 common frames omitted
+Caused by: java.lang.NumberFormatException: For input string: "3600 "
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67) ~[na:na]
+	at java.base/java.lang.Integer.parseInt(Integer.java:668) ~[na:na]
+	at java.base/java.lang.Integer.parseInt(Integer.java:786) ~[na:na]
+	at org.springframework.cloud.netflix.eureka.EurekaClientAutoConfiguration.eurekaInstanceConfigBean(EurekaClientAutoConfiguration.java:157) ~[spring-cloud-netflix-eureka-client-4.3.0.jar:4.3.0]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.lambda$instantiate$0(SimpleInstantiationStrategy.java:172) ~[spring-beans-6.2.10.jar:6.2.10]
+	... 91 common frames omitted
+
+2025-09-13T16:07:59.535+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.Booking.BookingServicesApplication   : Starting BookingServicesApplication using Java 17.0.12 with PID 14876 (C:\Spring boot (STS)\Microservice_Project\BookingServices\target\classes started by admin in C:\Spring boot (STS)\Microservice_Project\BookingServices)
+2025-09-13T16:07:59.537+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.Booking.BookingServicesApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-09-13T16:07:59.648+05:30  INFO 14876 --- [BookingServices] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-13T16:07:59.649+05:30  INFO 14876 --- [BookingServices] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-13T16:08:01.582+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=1b360455-dc69-3a24-bac1-a3b507f8c710
+2025-09-13T16:08:02.307+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 3600 (http)
+2025-09-13T16:08:02.328+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-13T16:08:02.329+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-13T16:08:02.428+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-13T16:08:02.429+05:30  INFO 14876 --- [BookingServices] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2779 ms
+2025-09-13T16:08:02.735+05:30  WARN 14876 --- [BookingServices] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-09-13T16:08:03.152+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.s.c.openfeign.FeignClientFactoryBean   : For 'PROPERTYSERVICES' URL not provided. Will try picking an instance via load-balancing.
+2025-09-13T16:08:03.216+05:30  WARN 14876 --- [BookingServices] [restartedMain] o.s.c.o.support.SpringMvcContract        : [OpenFeign Warning] Feign method 'public abstract com.Booking.dto.ApiResponse<com.Booking.dto.Room> com.Booking.client.PropertyClient.getRoomType(long)' is declared as GET with parameters, but none of the parameters are annotated (e.g. @RequestParam, @RequestHeader, @PathVariable, etc). This may result in fallback to POST at runtime. Consider explicitly annotating parameters.
+2025-09-13T16:08:04.299+05:30  INFO 14876 --- [BookingServices] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-13T16:08:04.349+05:30  WARN 14876 --- [BookingServices] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-13T16:08:04.450+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-13T16:08:04.498+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-13T16:08:04.511+05:30  INFO 14876 --- [BookingServices] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-13T16:08:04.533+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-13T16:08:04.533+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-13T16:08:04.534+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-13T16:08:04.534+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-13T16:08:04.535+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-13T16:08:04.535+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-13T16:08:04.536+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-13T16:08:05.283+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-13T16:08:05.287+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-13T16:08:05.290+05:30  INFO 14876 --- [BookingServices] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-13T16:08:05.295+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1757759885293 with initial instances count: 1
+2025-09-13T16:08:05.300+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application BOOKINGSERVICES with eureka with status UP
+2025-09-13T16:08:05.302+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1757759885302, current=UP, previous=STARTING]
+2025-09-13T16:08:05.305+05:30  INFO 14876 --- [BookingServices] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_BOOKINGSERVICES/DESKTOP-PC-UTKARSH:BookingServices:3600: registering service...
+2025-09-13T16:08:05.344+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 3600 (http) with context path '/'
+2025-09-13T16:08:05.346+05:30  INFO 14876 --- [BookingServices] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 3600
+2025-09-13T16:08:05.402+05:30  INFO 14876 --- [BookingServices] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_BOOKINGSERVICES/DESKTOP-PC-UTKARSH:BookingServices:3600 - registration status: 204
+2025-09-13T16:08:05.585+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.Booking.BookingServicesApplication   : Started BookingServicesApplication in 7.042 seconds (process running for 8.824)
+2025-09-13T16:13:04.544+05:30  INFO 14876 --- [BookingServices] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-13T16:16:15.992+05:30  INFO 14876 --- [BookingServices] [http-nio-3600-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-13T16:16:15.994+05:30  INFO 14876 --- [BookingServices] [http-nio-3600-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-13T16:16:15.998+05:30  INFO 14876 --- [BookingServices] [http-nio-3600-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2025-09-13T16:16:16.838+05:30 ERROR 14876 --- [BookingServices] [http-nio-3600-exec-2] c.Booking.controller.BookingController   : Error occurred: [400] during [GET] to [http://PROPERTYSERVICES/api/v1/property/property-id?propertyid=1] [PropertyClient#findPropertyById(long)]: [{"timestamp":"2025-09-13T10:46:16.777+00:00","status":400,"error":"Bad Request","trace":"org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'id' for metho... (5515 bytes)]
+2025-09-13T16:18:04.555+05:30  INFO 14876 --- [BookingServices] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-13T16:19:55.340+05:30 ERROR 14876 --- [BookingServices] [http-nio-3600-exec-5] c.Booking.controller.BookingController   : Error occurred: [400] during [GET] to [http://PROPERTYSERVICES/api/v1/property/property-id?propertyid=3] [PropertyClient#findPropertyById(long)]: [{"timestamp":"2025-09-13T10:49:55.333+00:00","status":400,"error":"Bad Request","trace":"org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'id' for metho... (5515 bytes)]
+2025-09-13T16:20:07.334+05:30 ERROR 14876 --- [BookingServices] [http-nio-3600-exec-6] c.Booking.controller.BookingController   : Error occurred: [400] during [GET] to [http://PROPERTYSERVICES/api/v1/property/property-id?propertyid=3] [PropertyClient#findPropertyById(long)]: [{"timestamp":"2025-09-13T10:50:07.330+00:00","status":400,"error":"Bad Request","trace":"org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'id' for metho... (5515 bytes)]
+2025-09-13T16:20:09.028+05:30 ERROR 14876 --- [BookingServices] [http-nio-3600-exec-7] c.Booking.controller.BookingController   : Error occurred: [400] during [GET] to [http://PROPERTYSERVICES/api/v1/property/property-id?propertyid=3] [PropertyClient#findPropertyById(long)]: [{"timestamp":"2025-09-13T10:50:09.021+00:00","status":400,"error":"Bad Request","trace":"org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'id' for metho... (5515 bytes)]
+2025-09-13T16:23:04.561+05:30  INFO 14876 --- [BookingServices] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-13T16:25:49.063+05:30  INFO 14876 --- [BookingServices] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-09-13T16:25:49.069+05:30  INFO 14876 --- [BookingServices] [Thread-1] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application BOOKINGSERVICES with eureka with status DOWN
+2025-09-13T16:25:49.069+05:30  INFO 14876 --- [BookingServices] [Thread-1] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1757760949069, current=DOWN, previous=UP]
+2025-09-13T16:25:49.070+05:30  INFO 14876 --- [BookingServices] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_BOOKINGSERVICES/DESKTOP-PC-UTKARSH:BookingServices:3600: registering service...
+2025-09-13T16:25:49.079+05:30  INFO 14876 --- [BookingServices] [Thread-1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-13T16:25:49.098+05:30  INFO 14876 --- [BookingServices] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_BOOKINGSERVICES/DESKTOP-PC-UTKARSH:BookingServices:3600 - registration status: 204
+2025-09-13T16:25:49.593+05:30  INFO 14876 --- [BookingServices] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-09-13T16:25:49.606+05:30  INFO 14876 --- [BookingServices] [Thread-1] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-09-13T16:25:52.609+05:30  INFO 14876 --- [BookingServices] [Thread-1] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-09-13T16:25:52.629+05:30  INFO 14876 --- [BookingServices] [Thread-1] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_BOOKINGSERVICES/DESKTOP-PC-UTKARSH:BookingServices:3600 - deregister  status: 200
+2025-09-13T16:25:52.630+05:30  INFO 14876 --- [BookingServices] [Thread-1] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-09-13T16:25:53.195+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.Booking.BookingServicesApplication   : Starting BookingServicesApplication using Java 17.0.12 with PID 14876 (C:\Spring boot (STS)\Microservice_Project\BookingServices\target\classes started by admin in C:\Spring boot (STS)\Microservice_Project\BookingServices)
+2025-09-13T16:25:53.195+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.Booking.BookingServicesApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-09-13T16:25:53.937+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=1b360455-dc69-3a24-bac1-a3b507f8c710
+2025-09-13T16:25:54.040+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 3600 (http)
+2025-09-13T16:25:54.045+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-13T16:25:54.045+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-13T16:25:54.114+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-13T16:25:54.114+05:30  INFO 14876 --- [BookingServices] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 914 ms
+2025-09-13T16:25:54.240+05:30  WARN 14876 --- [BookingServices] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-09-13T16:25:54.483+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.s.c.openfeign.FeignClientFactoryBean   : For 'PROPERTYSERVICES' URL not provided. Will try picking an instance via load-balancing.
+2025-09-13T16:25:54.508+05:30  WARN 14876 --- [BookingServices] [restartedMain] o.s.c.o.support.SpringMvcContract        : [OpenFeign Warning] Feign method 'public abstract com.Booking.dto.ApiResponse<com.Booking.dto.Room> com.Booking.client.PropertyClient.getRoomType(long)' is declared as GET with parameters, but none of the parameters are annotated (e.g. @RequestParam, @RequestHeader, @PathVariable, etc). This may result in fallback to POST at runtime. Consider explicitly annotating parameters.
+2025-09-13T16:25:54.941+05:30  INFO 14876 --- [BookingServices] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-13T16:25:54.965+05:30  WARN 14876 --- [BookingServices] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-13T16:25:55.025+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-13T16:25:55.030+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-13T16:25:55.030+05:30  INFO 14876 --- [BookingServices] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-13T16:25:55.030+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-13T16:25:55.030+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-13T16:25:55.030+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-13T16:25:55.030+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-13T16:25:55.030+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-13T16:25:55.038+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-13T16:25:55.038+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-13T16:25:55.113+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-13T16:25:55.113+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-13T16:25:55.113+05:30  INFO 14876 --- [BookingServices] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-13T16:25:55.113+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1757760955113 with initial instances count: 2
+2025-09-13T16:25:55.113+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application BOOKINGSERVICES with eureka with status UP
+2025-09-13T16:25:55.113+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1757760955113, current=UP, previous=STARTING]
+2025-09-13T16:25:55.121+05:30  INFO 14876 --- [BookingServices] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_BOOKINGSERVICES/DESKTOP-PC-UTKARSH:BookingServices:3600: registering service...
+2025-09-13T16:25:55.129+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 3600 (http) with context path '/'
+2025-09-13T16:25:55.129+05:30  INFO 14876 --- [BookingServices] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 3600
+2025-09-13T16:25:55.145+05:30  INFO 14876 --- [BookingServices] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_BOOKINGSERVICES/DESKTOP-PC-UTKARSH:BookingServices:3600 - registration status: 204
+2025-09-13T16:25:55.386+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.Booking.BookingServicesApplication   : Started BookingServicesApplication in 2.575 seconds (process running for 1078.627)
+2025-09-13T16:25:55.394+05:30  INFO 14876 --- [BookingServices] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-09-13T16:26:09.506+05:30  INFO 14876 --- [BookingServices] [http-nio-3600-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-13T16:26:09.506+05:30  INFO 14876 --- [BookingServices] [http-nio-3600-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-13T16:26:09.512+05:30  INFO 14876 --- [BookingServices] [http-nio-3600-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 6 ms
+2025-09-13T16:26:09.575+05:30 ERROR 14876 --- [BookingServices] [http-nio-3600-exec-3] c.Booking.controller.BookingController   : Error occurred: [400] during [GET] to [http://PROPERTYSERVICES/api/v1/property/property-id?propertyid=3] [PropertyClient#findPropertyById(long)]: [{"timestamp":"2025-09-13T10:56:09.575+00:00","status":400,"error":"Bad Request","trace":"org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'id' for metho... (5515 bytes)]
+2025-09-13T16:27:55.458+05:30  INFO 14876 --- [BookingServices] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-09-13T16:27:55.460+05:30  INFO 14876 --- [BookingServices] [Thread-7] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application BOOKINGSERVICES with eureka with status DOWN
+2025-09-13T16:27:55.461+05:30  INFO 14876 --- [BookingServices] [Thread-7] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1757761075461, current=DOWN, previous=UP]
+2025-09-13T16:27:55.461+05:30  INFO 14876 --- [BookingServices] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_BOOKINGSERVICES/DESKTOP-PC-UTKARSH:BookingServices:3600: registering service...
+2025-09-13T16:27:55.462+05:30  INFO 14876 --- [BookingServices] [Thread-7] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-13T16:27:55.467+05:30  INFO 14876 --- [BookingServices] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_BOOKINGSERVICES/DESKTOP-PC-UTKARSH:BookingServices:3600 - registration status: 204
+2025-09-13T16:27:56.019+05:30  INFO 14876 --- [BookingServices] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-09-13T16:27:56.032+05:30  INFO 14876 --- [BookingServices] [Thread-7] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-09-13T16:27:59.048+05:30  INFO 14876 --- [BookingServices] [Thread-7] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-09-13T16:27:59.066+05:30  INFO 14876 --- [BookingServices] [Thread-7] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_BOOKINGSERVICES/DESKTOP-PC-UTKARSH:BookingServices:3600 - deregister  status: 200
+2025-09-13T16:27:59.067+05:30  INFO 14876 --- [BookingServices] [Thread-7] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-09-13T16:27:59.415+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.Booking.BookingServicesApplication   : Starting BookingServicesApplication using Java 17.0.12 with PID 14876 (C:\Spring boot (STS)\Microservice_Project\BookingServices\target\classes started by admin in C:\Spring boot (STS)\Microservice_Project\BookingServices)
+2025-09-13T16:27:59.416+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.Booking.BookingServicesApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-09-13T16:27:59.989+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=1b360455-dc69-3a24-bac1-a3b507f8c710
+2025-09-13T16:28:00.105+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 3600 (http)
+2025-09-13T16:28:00.106+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-13T16:28:00.107+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-13T16:28:00.158+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-13T16:28:00.159+05:30  INFO 14876 --- [BookingServices] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 739 ms
+2025-09-13T16:28:00.259+05:30  WARN 14876 --- [BookingServices] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-09-13T16:28:00.504+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.s.c.openfeign.FeignClientFactoryBean   : For 'PROPERTYSERVICES' URL not provided. Will try picking an instance via load-balancing.
+2025-09-13T16:28:00.931+05:30  WARN 14876 --- [BookingServices] [restartedMain] o.s.c.o.support.SpringMvcContract        : [OpenFeign Warning] Feign method 'public abstract com.Booking.dto.ApiResponse<com.Booking.dto.Room> com.Booking.client.PropertyClient.getRoomType(long)' is declared as GET with parameters, but none of the parameters are annotated (e.g. @RequestParam, @RequestHeader, @PathVariable, etc). This may result in fallback to POST at runtime. Consider explicitly annotating parameters.
+2025-09-13T16:28:01.396+05:30  INFO 14876 --- [BookingServices] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-13T16:28:01.428+05:30  WARN 14876 --- [BookingServices] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-13T16:28:01.467+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-13T16:28:01.471+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-13T16:28:01.471+05:30  INFO 14876 --- [BookingServices] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-13T16:28:01.471+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-13T16:28:01.471+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-13T16:28:01.471+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-13T16:28:01.471+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-13T16:28:01.471+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-13T16:28:01.471+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-13T16:28:01.471+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-13T16:28:01.537+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-13T16:28:01.537+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-13T16:28:01.542+05:30  INFO 14876 --- [BookingServices] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-13T16:28:01.543+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1757761081543 with initial instances count: 1
+2025-09-13T16:28:01.543+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application BOOKINGSERVICES with eureka with status UP
+2025-09-13T16:28:01.544+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1757761081544, current=UP, previous=STARTING]
+2025-09-13T16:28:01.544+05:30  INFO 14876 --- [BookingServices] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_BOOKINGSERVICES/DESKTOP-PC-UTKARSH:BookingServices:3600: registering service...
+2025-09-13T16:28:01.552+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 3600 (http) with context path '/'
+2025-09-13T16:28:01.552+05:30  INFO 14876 --- [BookingServices] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 3600
+2025-09-13T16:28:01.569+05:30  INFO 14876 --- [BookingServices] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_BOOKINGSERVICES/DESKTOP-PC-UTKARSH:BookingServices:3600 - registration status: 204
+2025-09-13T16:28:01.756+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.Booking.BookingServicesApplication   : Started BookingServicesApplication in 2.597 seconds (process running for 1205.0)
+2025-09-13T16:28:01.765+05:30  INFO 14876 --- [BookingServices] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-09-13T16:28:06.274+05:30  INFO 14876 --- [BookingServices] [http-nio-3600-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-13T16:28:06.274+05:30  INFO 14876 --- [BookingServices] [http-nio-3600-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-13T16:28:06.275+05:30  INFO 14876 --- [BookingServices] [http-nio-3600-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-09-13T16:28:06.707+05:30 ERROR 14876 --- [BookingServices] [http-nio-3600-exec-2] c.Booking.controller.BookingController   : Error occurred: Error while extracting response for type [com.Booking.dto.ApiResponse<com.Booking.dto.RoomAvailability>] and content type [application/json]
+2025-09-13T16:33:01.483+05:30  INFO 14876 --- [BookingServices] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-13T16:38:01.491+05:30  INFO 14876 --- [BookingServices] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-13T16:43:01.495+05:30  INFO 14876 --- [BookingServices] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-13T19:36:53.128+05:30  INFO 14876 --- [BookingServices] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-13T19:37:22.190+05:30  INFO 14876 --- [BookingServices] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-09-13T19:37:22.194+05:30  INFO 14876 --- [BookingServices] [Thread-13] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application BOOKINGSERVICES with eureka with status DOWN
+2025-09-13T19:37:22.194+05:30  INFO 14876 --- [BookingServices] [Thread-13] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1757772442194, current=DOWN, previous=UP]
+2025-09-13T19:37:22.194+05:30  INFO 14876 --- [BookingServices] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_BOOKINGSERVICES/DESKTOP-PC-UTKARSH:BookingServices:3600: registering service...
+2025-09-13T19:37:22.195+05:30  INFO 14876 --- [BookingServices] [Thread-13] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-13T19:37:22.222+05:30  INFO 14876 --- [BookingServices] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_BOOKINGSERVICES/DESKTOP-PC-UTKARSH:BookingServices:3600 - registration status: 204
+2025-09-13T19:37:22.648+05:30  INFO 14876 --- [BookingServices] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-09-13T19:37:22.653+05:30  INFO 14876 --- [BookingServices] [Thread-13] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-09-13T19:37:25.662+05:30  INFO 14876 --- [BookingServices] [Thread-13] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-09-13T19:37:25.662+05:30  WARN 14876 --- [BookingServices] [DiscoveryClient-%d] c.netflix.discovery.TimedSupervisorTask  : task supervisor shutting down, can't accept the task
+2025-09-13T19:37:25.670+05:30  INFO 14876 --- [BookingServices] [Thread-13] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_BOOKINGSERVICES/DESKTOP-PC-UTKARSH:BookingServices:3600 - deregister  status: 200
+2025-09-13T19:37:25.670+05:30  INFO 14876 --- [BookingServices] [Thread-13] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-09-13T19:37:26.157+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.Booking.BookingServicesApplication   : Starting BookingServicesApplication using Java 17.0.12 with PID 14876 (C:\Spring boot (STS)\Microservice_Project\BookingServices\target\classes started by admin in C:\Spring boot (STS)\Microservice_Project\BookingServices)
+2025-09-13T19:37:26.158+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.Booking.BookingServicesApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-09-13T19:37:26.928+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=1b360455-dc69-3a24-bac1-a3b507f8c710
+2025-09-13T19:37:27.037+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 3600 (http)
+2025-09-13T19:37:27.039+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-13T19:37:27.039+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-13T19:37:27.468+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-13T19:37:27.469+05:30  INFO 14876 --- [BookingServices] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1305 ms
+2025-09-13T19:37:27.492+05:30  WARN 14876 --- [BookingServices] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'bookingController' defined in file [C:\Spring boot (STS)\Microservice_Project\BookingServices\target\classes\com\Booking\controller\BookingController.class]: Failed to instantiate [com.Booking.controller.BookingController]: Constructor threw exception
+2025-09-13T19:37:27.493+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-09-13T19:37:27.508+05:30  INFO 14876 --- [BookingServices] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-09-13T19:37:27.550+05:30 ERROR 14876 --- [BookingServices] [restartedMain] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'bookingController' defined in file [C:\Spring boot (STS)\Microservice_Project\BookingServices\target\classes\com\Booking\controller\BookingController.class]: Failed to instantiate [com.Booking.controller.BookingController]: Constructor threw exception
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateBean(AbstractAutowireCapableBeanFactory.java:1357) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1242) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1222) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1188) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1123) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:987) ~[spring-context-6.2.10.jar:6.2.10]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627) ~[spring-context-6.2.10.jar:6.2.10]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.5.5.jar:3.5.5]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752) ~[spring-boot-3.5.5.jar:3.5.5]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439) ~[spring-boot-3.5.5.jar:3.5.5]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318) ~[spring-boot-3.5.5.jar:3.5.5]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) ~[spring-boot-3.5.5.jar:3.5.5]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) ~[spring-boot-3.5.5.jar:3.5.5]
+	at com.Booking.BookingServicesApplication.main(BookingServicesApplication.java:15) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50) ~[spring-boot-devtools-3.5.5.jar:3.5.5]
+Caused by: org.springframework.beans.BeanInstantiationException: Failed to instantiate [com.Booking.controller.BookingController]: Constructor threw exception
+	at org.springframework.beans.BeanUtils.instantiateClass(BeanUtils.java:223) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:123) ~[spring-beans-6.2.10.jar:6.2.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateBean(AbstractAutowireCapableBeanFactory.java:1351) ~[spring-beans-6.2.10.jar:6.2.10]
+	... 24 common frames omitted
+Caused by: java.lang.Error: Unresolved compilation problem: 
+	Syntax error, insert "}" to complete ClassBody
+
+	at com.Booking.controller.BookingController.<init>(BookingController.java:75) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480) ~[na:na]
+	at org.springframework.beans.BeanUtils.instantiateClass(BeanUtils.java:197) ~[spring-beans-6.2.10.jar:6.2.10]
+	... 26 common frames omitted
+
+2025-09-13T19:37:32.638+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.Booking.BookingServicesApplication   : Starting BookingServicesApplication using Java 17.0.12 with PID 14876 (C:\Spring boot (STS)\Microservice_Project\BookingServices\target\classes started by admin in C:\Spring boot (STS)\Microservice_Project\BookingServices)
+2025-09-13T19:37:32.638+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.Booking.BookingServicesApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-09-13T19:37:33.120+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=1b360455-dc69-3a24-bac1-a3b507f8c710
+2025-09-13T19:37:33.225+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 3600 (http)
+2025-09-13T19:37:33.230+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-13T19:37:33.230+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-13T19:37:33.288+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.a.c.c.C.[Tomcat-1].[localhost].[/]     : Initializing Spring embedded WebApplicationContext
+2025-09-13T19:37:33.288+05:30  INFO 14876 --- [BookingServices] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 645 ms
+2025-09-13T19:37:33.389+05:30  WARN 14876 --- [BookingServices] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-09-13T19:37:33.626+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.s.c.openfeign.FeignClientFactoryBean   : For 'PROPERTYSERVICES' URL not provided. Will try picking an instance via load-balancing.
+2025-09-13T19:37:33.636+05:30  WARN 14876 --- [BookingServices] [restartedMain] o.s.c.o.support.SpringMvcContract        : [OpenFeign Warning] Feign method 'public abstract com.Booking.dto.ApiResponse<com.Booking.dto.Room> com.Booking.client.PropertyClient.getRoomType(long)' is declared as GET with parameters, but none of the parameters are annotated (e.g. @RequestParam, @RequestHeader, @PathVariable, etc). This may result in fallback to POST at runtime. Consider explicitly annotating parameters.
+2025-09-13T19:37:34.053+05:30  INFO 14876 --- [BookingServices] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-13T19:37:34.074+05:30  WARN 14876 --- [BookingServices] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-13T19:37:34.121+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-13T19:37:34.127+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-13T19:37:34.127+05:30  INFO 14876 --- [BookingServices] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-13T19:37:34.128+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-13T19:37:34.128+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-13T19:37:34.129+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-13T19:37:34.129+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-13T19:37:34.129+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-13T19:37:34.130+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-13T19:37:34.132+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-13T19:37:34.174+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-13T19:37:34.175+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-13T19:37:34.176+05:30  INFO 14876 --- [BookingServices] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-13T19:37:34.176+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1757772454176 with initial instances count: 2
+2025-09-13T19:37:34.178+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application BOOKINGSERVICES with eureka with status UP
+2025-09-13T19:37:34.179+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1757772454179, current=UP, previous=STARTING]
+2025-09-13T19:37:34.179+05:30  INFO 14876 --- [BookingServices] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_BOOKINGSERVICES/DESKTOP-PC-UTKARSH:BookingServices:3600: registering service...
+2025-09-13T19:37:34.185+05:30  INFO 14876 --- [BookingServices] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 3600 (http) with context path '/'
+2025-09-13T19:37:34.186+05:30  INFO 14876 --- [BookingServices] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 3600
+2025-09-13T19:37:34.208+05:30  INFO 14876 --- [BookingServices] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_BOOKINGSERVICES/DESKTOP-PC-UTKARSH:BookingServices:3600 - registration status: 204
+2025-09-13T19:37:34.405+05:30  INFO 14876 --- [BookingServices] [restartedMain] com.Booking.BookingServicesApplication   : Started BookingServicesApplication in 2.005 seconds (process running for 12577.679)
+2025-09-13T19:37:34.408+05:30  INFO 14876 --- [BookingServices] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-09-13T19:37:59.762+05:30  INFO 14876 --- [BookingServices] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-09-13T19:37:59.763+05:30  INFO 14876 --- [BookingServices] [Thread-19] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application BOOKINGSERVICES with eureka with status DOWN
+2025-09-13T19:37:59.763+05:30  INFO 14876 --- [BookingServices] [Thread-19] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1757772479763, current=DOWN, previous=UP]
+2025-09-13T19:37:59.764+05:30  INFO 14876 --- [BookingServices] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_BOOKINGSERVICES/DESKTOP-PC-UTKARSH:BookingServices:3600: registering service...
+2025-09-13T19:37:59.765+05:30  INFO 14876 --- [BookingServices] [Thread-19] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-13T19:37:59.776+05:30  INFO 14876 --- [BookingServices] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_BOOKINGSERVICES/DESKTOP-PC-UTKARSH:BookingServices:3600 - registration status: 204
+2025-09-13T19:38:00.176+05:30  INFO 14876 --- [BookingServices] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-09-13T19:38:00.181+05:30  INFO 14876 --- [BookingServices] [Thread-19] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-09-13T19:38:03.182+05:30  INFO 14876 --- [BookingServices] [Thread-19] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-09-13T19:38:03.203+05:30  INFO 14876 --- [BookingServices] [Thread-19] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_BOOKINGSERVICES/DESKTOP-PC-UTKARSH:BookingServices:3600 - deregister  status: 200
+2025-09-13T19:38:03.204+05:30  INFO 14876 --- [BookingServices] [Thread-19] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
